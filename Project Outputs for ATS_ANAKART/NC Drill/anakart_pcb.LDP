@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\Users\alioz\Documents\ATS\devre_tasarýmlarý\ATS_ANKART\ATS_ANAKART\anakart_pcb.PcbDoc
+LayersSetName=Top_Bot_Plated_Thru_Holes|DrillFile=anakart_pcb-plated.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_NonPlated_Thru_Holes|DrillFile=anakart_pcb-nonplated.txt|DrillLayers=gtl,gbl

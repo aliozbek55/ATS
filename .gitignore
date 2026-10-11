@@ -1,0 +1,17 @@
+# Altium otomatik yedekleri ve geçici dosyalar
+History/
+Project Logs for */
+__Previews/
+*.SchDocPreview
+*.PcbDocPreview
+~$*
+*.$$$
+*.~*
+*.bak
+*.LOG
+.~lock*
+
+# Sistem dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store

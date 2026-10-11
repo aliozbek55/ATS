@@ -1,0 +1,10 @@
+Output: Bill of Materials
+Type  : BOM
+From  : Variant [[No Variations]] of Project [ATS_ANAKART.PrjPcb]
+   Generated File[Bill of Materials-ATS_ANAKART.xlsx]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 15:55:49 On 1.08.2025
