@@ -1,14 +1,10 @@
 # ATS Anakart
 
-Altium Designer ile tasarlanmış ATS anakart PCB projesi. Kart **üretildi ve test edildi**.
+Altium Designer ile tasarladığım ATS kartını Akıllı Tarım Sistemlerinde anakart işlevini görmesi için ürettim.
 
 ## Üretilen kart
 
 ![Üretilen ve montajı yapılmış ATS V1 kartı](fotograflar/uretilen_kart.jpeg)
-
-## Test
-
-Kart, dokunmatik kontrol paneli ekranıyla birlikte çalışırken:
 
 ![Test sırasında kart ve kontrol paneli ekranı](fotograflar/test_ekran.jpeg)
 
@@ -34,21 +30,3 @@ Kart, dokunmatik kontrol paneli ekranıyla birlikte çalışırken:
 
 Tam liste: [`Project Outputs for ATS_ANAKART/BOM`](Project%20Outputs%20for%20ATS_ANAKART/BOM)
 
-## Dosya yapısı
-
-| Dosya / Klasör | İçerik |
-|---|---|
-| `ATS_ANAKART.PrjPcb` | Altium proje dosyası |
-| `anakart_sematik.SchDoc` | Şematik |
-| `anakart_pcb.PcbDoc` | PCB yerleşimi |
-| `anakart_pcb.step` | 3D model (STEP) |
-| `Schlib1.SchLib`, `PcbLib1.PcbLib` | Proje sembol / footprint kütüphaneleri |
-| `lib/` | Harici parça kütüphaneleri (SIM800C, SMF05C, MSD-1-A, T520D) |
-| `Project Outputs for ATS_ANAKART/` | Gerber, NC Drill, BOM, Pick & Place çıktıları |
-| `ats_anakart_gerber.zip` | Üretime gönderilen Gerber paketi |
-| `fotograflar/` | Üretilen kart ve test fotoğrafları, 3D görseller, şematik PDF |
-| `ATS_ANAKART.OutJob` | Çıktı (PDF) iş dosyası |
-
-## Açma
-
-Projeyi açmak için Altium Designer'da `ATS_ANAKART.PrjPcb` dosyasını açın.
