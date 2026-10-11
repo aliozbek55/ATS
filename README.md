@@ -2,7 +2,17 @@
 
 Altium Designer ile tasarlanmış ATS anakart PCB projesi. Kart **üretildi ve test edildi**.
 
-## Görseller
+## Üretilen kart
+
+![Üretilen ve montajı yapılmış ATS V1 kartı](fotograflar/uretilen_kart.jpeg)
+
+## Test
+
+Kart, dokunmatik kontrol paneli ekranıyla birlikte çalışırken:
+
+![Test sırasında kart ve kontrol paneli ekranı](fotograflar/test_ekran.jpeg)
+
+## 3D görseller
 
 ![Kartın üstten 3D görünümü](fotograflar/ust_goruntu.png)
 
@@ -36,7 +46,7 @@ Tam liste: [`Project Outputs for ATS_ANAKART/BOM`](Project%20Outputs%20for%20ATS
 | `lib/` | Harici parça kütüphaneleri (SIM800C, SMF05C, MSD-1-A, T520D) |
 | `Project Outputs for ATS_ANAKART/` | Gerber, NC Drill, BOM, Pick & Place çıktıları |
 | `ats_anakart_gerber.zip` | Üretime gönderilen Gerber paketi |
-| `fotograflar/` | 3D görseller ve şematik PDF |
+| `fotograflar/` | Üretilen kart ve test fotoğrafları, 3D görseller, şematik PDF |
 | `ATS_ANAKART.OutJob` | Çıktı (PDF) iş dosyası |
 
 ## Açma
