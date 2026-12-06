@@ -1,9 +1,0 @@
-Manufacturer=KEMET
-PartNumber=T520D107M010ATE018
-PartCategory=Capacitor
-PackageCategory=Other
-PinCount=2
-Version=5.1
-Released=2023-03-07 11:13:31
-Downloaded=2025-05-30 20:09:21
-3D=Y

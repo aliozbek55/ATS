@@ -1,9 +1,0 @@
-Manufacturer=Same Sky
-PartNumber=MSD-1-A
-PartCategory=Connector
-PackageCategory=Other
-PinCount=13
-Version=8.6
-Released=2023-12-13 04:45:14
-Downloaded=2025-05-31 14:22:44
-3D=Y
